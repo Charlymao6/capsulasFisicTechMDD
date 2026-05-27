@@ -1,5 +1,7 @@
 # FisicTech: Cápsulas de Aprendizaje para Educación Física
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FCharlymao6%2FcapsulasFisicTechMDD)
+
 **FisicTech** es un Material Didáctico Digital (MDD) diseñado bajo un enfoque de **microaprendizaje (micro-learning)** y fundamentado en la **Teoría del Aprendizaje Experiencial de Kolb**. Su propósito fundamental es ayudar a los estudiantes universitarios y jóvenes (16 a 28 años) a optimizar su técnica corporal, evitar lesiones biomecánicas y fomentar un acondicionamiento físico reflexivo y autónomo.
 
 Este proyecto ha sido desarrollado por **Carlos Manuel Alpuche Ortiz** como parte de la *Maestría en Tecnologías para el Aprendizaje y el Conocimiento* de la **Universidad Juárez Autónoma de Tabasco (UJAT)**, División Académica de Ciencias y Tecnologías de la Información (DACYTI).
@@ -74,6 +76,25 @@ Una vez que tus archivos estén en GitHub:
 5. Bajo **Branch**, selecciona la rama `main` y la carpeta `/ (root)`. Haz clic en **Save** (Guardar).
 6. ¡Listo! Espera alrededor de 1 a 2 minutos. GitHub generará un enlace público en la parte superior de esa misma sección con una estructura similar a:
    `https://TU_USUARIO.github.io/NOMBRE_DEL_REPOSITORIO/`
+
+---
+
+## ⚡ ¿Cómo desplegar en Vercel?
+
+Vercel detecta automáticamente este proyecto como una aplicación estática y la despliega al instante de forma gratuita con cabeceras de seguridad y optimización de caché ya configuradas.
+
+### Método Rápido (Un solo clic)
+1. Haz clic en el botón **Deploy with Vercel** al inicio de este archivo.
+2. Inicia sesión con tu cuenta de GitHub.
+3. Asigna un nombre al repositorio que se creará en tu cuenta (o vincula el existente).
+4. Haz clic en **Create** (Crear) y Vercel se encargará del resto.
+
+### Método Manual desde el Dashboard de Vercel
+1. Entra a tu panel de **[Vercel](https://vercel.com/)** y haz clic en **Add New...** -> **Project**.
+2. Selecciona e importa tu repositorio de GitHub `capsulasFisicTechMDD`.
+3. En la configuración de construcción (*Build and Development Settings*), deja todo por defecto (Vercel detectará el archivo `index.html` automáticamente).
+4. Haz clic en **Deploy**.
+5. Vercel te proporcionará un enlace permanente y gratuito de producción (ej. `https://capsulas-fisic-tech-mdd.vercel.app`).
 
 ---
 
